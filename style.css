@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+body {
+    background: #f9f6f1;
+    color: #333;
+}
+
+/* COVER */
+.cover {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+                url("https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cover-box {
+    color: white;
+    text-align: center;
+    max-width: 500px;
+}
+
+.cover h1 {
+    font-size: 3rem;
+    margin: 15px 0;
+}
+
+.quote {
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* SECTION */
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* SAVE DATE */
+.save-date img {
+    width: 260px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 10px;
+}
+
+/* EVENT */
+.event-info {
+    background: #eee;
+}
+
+.info-box {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 300px;
+    border-radius: 8px;
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* NOTES */
+.notes ul {
+    list-style: none;
+    max-width: 300px;
+    margin: auto;
+}
+
+.notes li {
+    background: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+}
+
+/* RSVP */
+form {
+    max-width: 250px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, button {
+    padding: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #ddd;
+    padding: 20px;
+    text-align: center;
+}
